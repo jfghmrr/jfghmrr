@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://jfghmrr.github.io/"><img src="assets/portfolio.png" alt="Портфолио" width="116"></a>
   <a href="https://jfghmrr.github.io/#resume"><img src="assets/cv.png" alt="Резюме по направлениям" width="116"></a>
-  <a href="https://t.me/jfghmrr"><img src="assets/telegram.png" alt="Telegram" width="116"></a>
+  <a href="https://t.me/miyuukkii"><img src="assets/telegram.png" alt="Telegram" width="116"></a>
   <a href="mailto:arinaarshin05@gmail.com"><img src="assets/mail.png" alt="Написать на почту" width="116"></a>
 </p>
 
