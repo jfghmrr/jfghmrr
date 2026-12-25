@@ -7,17 +7,21 @@
   <a href="mailto:arinaarshin05@gmail.com"><img src="assets/mail.png" alt="Написать на почту" width="116"></a>
 </p>
 
-## Привет, я Арина!
+С 2024 года разрабатываю сайты и веб-приложения на заказ. Пишу интерфейсы на React, создаю API и разворачиваю приложения в Docker.
 
-Я fullstack-разработчик. С 2024 года работаю с заказчиками на фрилансе. Пишу интерфейсы на React, разрабатываю API и разворачиваю приложения в Docker.
+## Избранные проекты
 
-### Три задачи из моих проектов
+<p align="center">
+  <a href="https://github.com/jfghmrr/petViza"><img src="assets/visa.jpg" width="32%" alt="Виза — список заявок"></a>
+  <a href="https://github.com/jfghmrr/VremyaITHack"><img src="assets/sing.jpg" width="32%" alt="Перепев — веб-караоке"></a>
+  <a href="https://github.com/jfghmrr/Le.codes_Hack"><img src="assets/room.jpg" width="32%" alt="MoveLogic — редактор комнаты"></a>
+</p>
 
 [**Виза**](https://github.com/jfghmrr/petViza)  ·  `React` `NestJS` `PostgreSQL`<br>
-Разработала сервис согласования заявок. В [одном из 13 тестов](https://github.com/jfghmrr/petViza/blob/main/server/src/requests/requests.service.spec.ts#L103-L111) проверяю, что руководитель не может одобрить собственную заявку.
+Разработала сервис согласования заявок. В [тесте](https://github.com/jfghmrr/petViza/blob/main/server/src/requests/requests.service.spec.ts#L103-L111) проверяю, что руководитель не может одобрить собственную заявку.
 
 [**Перепев**](https://github.com/jfghmrr/VremyaITHack)  ·  `Rust` `PostgreSQL`<br>
-Руководила командой и отвечала за бэкенд веб-караоке. В коде можно посмотреть, [как сервер восстанавливает матч](https://github.com/jfghmrr/VremyaITHack/blob/main/crates/api/src/matches.rs#L392-L426) после разрыва соединения.
+Руководила командой и отвечала за бэкенд веб-караоке. После обрыва связи [сервер восстанавливает матч](https://github.com/jfghmrr/VremyaITHack/blob/main/crates/api/src/matches.rs#L392-L426).
 
 [**MoveLogic**](https://github.com/jfghmrr/Le.codes_Hack)  ·  `TypeScript` `LeCodes`<br>
 Разрабатывала мобильное приложение для перестановки мебели. Продумала архитектуру и сценарии [редактора маршрута](https://github.com/jfghmrr/Le.codes_Hack/blob/main/src/editor.ts#L589-L610).
