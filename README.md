@@ -1,29 +1,25 @@
-[![Арина Васильева — веб-разработка, API и мобильные приложения](cover.jpg)](https://jfghmrr.github.io/)
+[![Вечер на Неве. Перейти в портфолио Арины Васильевой](cover.jpg)](https://jfghmrr.github.io/)
 
 <p align="center">
-  <a href="https://jfghmrr.github.io/"><b>Портфолио</b></a> &nbsp; · &nbsp;
-  <a href="https://jfghmrr.github.io/#resume">Резюме</a> &nbsp; · &nbsp;
-  <a href="https://t.me/jfghmrr">Telegram</a> &nbsp; · &nbsp;
-  <a href="mailto:arinaarshin05@gmail.com">arinaarshin05@gmail.com</a>
+  <a href="https://jfghmrr.github.io/"><img src="assets/portfolio.png" alt="Портфолио" width="116"></a>
+  <a href="https://jfghmrr.github.io/#resume"><img src="assets/cv.png" alt="Резюме по направлениям" width="116"></a>
+  <a href="https://t.me/jfghmrr"><img src="assets/telegram.png" alt="Telegram" width="116"></a>
+  <a href="mailto:arinaarshin05@gmail.com"><img src="assets/mail.png" alt="Написать на почту" width="116"></a>
 </p>
 
-Я Арина, fullstack-разработчик из Санкт-Петербурга. С 2024 года создаю сайты и веб-приложения на фрилансе. Проектирую интерфейсы, пишу API, подключаю базы данных и помогаю заказчикам после запуска.
+## Привет, я Арина!
 
-В 2026 году участвовала в шести командных соревнованиях. На **Nuclear IT Hack** наша команда заняла **первое место** с приложением «Сквор». Я отвечала за дизайн. Сейчас учусь в магистратуре ГУАП по направлению «Мехатроника и робототехника».
+Я fullstack-разработчик из Санкт-Петербурга. С 2024 года работаю с заказчиками на фрилансе. Пишу интерфейсы на React, разрабатываю API и разворачиваю приложения в Docker.
 
-## Избранные проекты
+### Три задачи из моих проектов
 
-| Проект | Задача и мой вклад |
-| --- | --- |
-| [**Виза**](https://github.com/jfghmrr/petViza) | Разработала сервис согласования заявок на React и NestJS. [13 тестов](https://github.com/jfghmrr/petViza/blob/main/server/src/requests/requests.service.spec.ts) проверяют права доступа и переходы между статусами. |
-| [**Перепев**](https://github.com/jfghmrr/VremyaITHack) | Руководила командой и занималась бэкендом веб-караоке. Сервис показывает, какие фразы стоит повторить. [Архитектура](https://github.com/jfghmrr/VremyaITHack/blob/main/ARCHITECTURE.md) |
-| [**MoveLogic**](https://github.com/jfghmrr/Le.codes_Hack) | Разрабатывала мобильное приложение для перестановки мебели. Проектировала архитектуру, экраны и сценарии. [Приложение в LeStore](https://store.le.codes/ru/uc05a39cce9/movelogic?lang=ru) |
-| [**Сквор**](https://github.com/jfghmrr/NuclearItHack) | Отвечала за дизайн Android-приложения, которое без интернета разбирает запись по участникам и формирует протокол. [Экраны](https://github.com/jfghmrr/NuclearItHack/tree/main/docs/screens) |
-| [**КСТ Визор**](https://github.com/jfghmrr/AIst-CyberHack102) | Занималась дизайном и тестированием AR-помощника для осмотра оборудования. [Сценарий осмотра](https://github.com/jfghmrr/AIst-CyberHack102#от-обхода-до-отчёта) |
-| [**PageCheck**](https://github.com/jfghmrr/PageCheck) | Учебный проект на Java и Spring Boot для проверки HTML перед публикацией. Десять правил, [тесты API](https://github.com/jfghmrr/PageCheck/tree/main/src/test/java/dev/arina/pagecheck) и экспорт отчёта. Подготовлен с помощью Codex. |
+[**Виза**](https://github.com/jfghmrr/petViza)  ·  `React` `NestJS` `PostgreSQL`<br>
+Разработала сервис согласования заявок. В [одном из 13 тестов](https://github.com/jfghmrr/petViza/blob/main/server/src/requests/requests.service.spec.ts#L103-L111) проверяю, что руководитель не может одобрить собственную заявку.
 
-Ещё можно [попробовать таблицу на React](https://jfghmrr.github.io/Test-task-Infotecs/) или посмотреть, как устроено [приложение «ЗуЗу Питомцы»](https://github.com/jfghmrr/zuzu) на Flutter и FastAPI.
+[**Перепев**](https://github.com/jfghmrr/VremyaITHack)  ·  `Rust` `PostgreSQL`<br>
+Руководила командой и отвечала за бэкенд веб-караоке. В коде можно посмотреть, [как сервер восстанавливает матч](https://github.com/jfghmrr/VremyaITHack/blob/main/crates/api/src/matches.rs#L392-L426) после разрыва соединения.
 
-## Резюме в PDF
+[**MoveLogic**](https://github.com/jfghmrr/Le.codes_Hack)  ·  `TypeScript` `LeCodes`<br>
+В мобильном планировщике перестановки работала над архитектурой приложения и сценариями [редактора маршрута](https://github.com/jfghmrr/Le.codes_Hack/blob/main/src/editor.ts#L589-L610).
 
-[Веб-разработка](https://jfghmrr.github.io/cv/Arina-Vasileva-Fullstack.pdf) · [Java Backend](https://jfghmrr.github.io/cv/Arina-Vasileva-Backend.pdf) · [Мобильная разработка](https://jfghmrr.github.io/cv/Arina-Vasileva-Mobile.pdf) · [QA](https://jfghmrr.github.io/cv/Arina-Vasileva-QA.pdf) · [Техническое SEO](https://jfghmrr.github.io/cv/Arina-Vasileva-SEO.pdf)
+[Демо таблицы на React ↗](https://jfghmrr.github.io/Test-task-Infotecs/)  ·  [Все проекты ↗](https://jfghmrr.github.io/#projects)
