@@ -1,4 +1,4 @@
-[![Арина Васильева · Fullstack-разработчик. Открыть портфолио](cover.jpg)](https://jfghmrr.github.io/)
+[![Арина Васильева · Fullstack-разработчик. Открыть портфолио](cover.jpg?v=2)](https://jfghmrr.github.io/)
 
 <p align="center">
   <a href="https://jfghmrr.github.io/"><img src="assets/portfolio.png" alt="Портфолио" width="116"></a>
